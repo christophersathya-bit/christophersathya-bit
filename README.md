@@ -1,4 +1,4 @@
-# Hi, I'm Christopher Sathiya Satchi 👋
+# Hi, I'm Christopher
 
 **Junior Researcher @ [CIIAE](https://ciiae.org) – Cáceres, Spain**  
 I build **open datasets**, **physics-informed machine learning**, **CFD solvers** and **simulation tools** for thermal energy storage and solar energy.
