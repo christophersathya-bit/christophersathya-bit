@@ -35,6 +35,13 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 
 ---
 
+### ✍️ Blogs
+
+- [**Heat Storage Hub**](https://heatstoragehub.blogspot.com/) - Plain-language guides to thermal energy storage (sensible, phase change and thermochemical), with worked examples, calculators and charts built from the open datasets above.
+- [**AI Through Comics**](https://scienceandmathematicmakeeasy.blogspot.com/) - Learn artificial intelligence and machine learning through friendly comics, with simple explanations and no scary maths.
+
+---
+
 ### 🛠️ Tech stack
 
 **Languages:** Python · Julia · Rust · C/C++ · MATLAB · TypeScript/React  
@@ -53,4 +60,4 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 
 ### 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/christophers828269107/) · [Google Scholar](https://scholar.google.com/citations?user=s9fiBJoAAAAJ) · 📍 Cáceres, Spain
+[LinkedIn](https://www.linkedin.com/in/christophers828269107/) · [Heat Storage Hub](https://heatstoragehub.blogspot.com/) · [AI Through Comics](https://scienceandmathematicmakeeasy.blogspot.com/) · [Google Scholar](https://scholar.google.com/citations?user=s9fiBJoAAAAJ) · 📍 Cáceres, Spain
