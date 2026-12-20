@@ -24,6 +24,8 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 ### Building
 
 - **Matrika** *(private, in development)* - CAD-to-mesh simulation workbench: large and dirty STL/CAD import, automatic geometry repair, meshing to a quality standard and a guided seven-stage workflow.
+- **Matrika Voice Notes** *(private, in development)* - Matrika add-on that turns speech from a Seeed XIAO nRF52840 Sense into text in ~99 languages, offline with Whisper, plus live sensor data from microcontroller boards.
+- **Matrika TinyML** *(private, in development)* - Matrika add-on to record sensor gestures, train a small neural network and run it on the microcontroller itself.
 - **Reelforge** *(private, in development)* - Free AI film studio: a Rust + React app that runs open-source generative models on Kaggle's free GPUs.
 - **PCM Enthalpy–Porosity Solver** *(private)* - 2D Julia solver for PCM melting and solidification with natural convection, validated against thermocouple measurements over a full heating–cooling cycle.
 - **Solar Collector Ray Tracing** *(private)* - SolTrace Monte Carlo models of a parabolic-trough collector, comparing receiver sizes.
