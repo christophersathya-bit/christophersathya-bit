@@ -14,7 +14,7 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 
 ### Open source
 
-- [**PCM Latent Storage Dataset**](https://github.com/christophersathya-bit/PCM_latent_storage_dataset) ![stars](https://img.shields.io/github/stars/christophersathya-bit/PCM_latent_storage_dataset?style=flat&label=stars&color=e3b341) - 766 solid–liquid phase change materials and 197 composites (−74 °C to 1085 °C), each with its source and a quality flag. ML-ready and CFD-ready tables.
+- [**PCM Latent Storage Dataset**](https://github.com/christophersathya-bit/PCM_latent_storage_dataset) ![stars](https://img.shields.io/github/stars/christophersathya-bit/PCM_latent_storage_dataset?style=flat&label=stars&color=e3b341) - 916 solid–liquid phase change materials and 229 composites, each with its source and a quality flag. ML-ready and CFD-ready tables.
 - [**SS-PCM Dataset**](https://github.com/christophersathya-bit/ss-pcm-dataset) ![stars](https://img.shields.io/github/stars/christophersathya-bit/ss-pcm-dataset?style=flat&label=stars&color=e3b341) - Solid–solid phase change materials: transition temperatures, latent heats and sources, with ML descriptors.
 - [**Thermochemical Energy Storage Database**](https://github.com/christophersathya-bit/thermochemical-energy-storage-database) ![stars](https://img.shields.io/github/stars/christophersathya-bit/thermochemical-energy-storage-database?style=flat&label=stars&color=e3b341) - 65 thermochemical storage materials and reactions, with classification, a 1D reactor model, an OpenFOAM packed-bed case and ML models.
 - [**Sensible Heat Storage**](https://github.com/christophersathya-bit/sensible-heat-storage) ![stars](https://img.shields.io/github/stars/christophersathya-bit/sensible-heat-storage?style=flat&label=stars&color=e3b341) - 15 sensible-heat storage media from 0 to ~2000 °C, plus 3,000 synthetic storage cases.
@@ -26,7 +26,9 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 - **Matrika** *(private, in development)* - CAD-to-mesh simulation workbench: large and dirty STL/CAD import, automatic geometry repair, meshing to a quality standard and a guided seven-stage workflow.
 - **Matrika Voice Notes** *(private, in development)* - Matrika add-on that turns speech from a Seeed XIAO nRF52840 Sense into text in ~99 languages, offline with Whisper, plus live sensor data from microcontroller boards.
 - **Matrika TinyML** *(private, in development)* - Matrika add-on to record sensor gestures, train a small neural network and run it on the microcontroller itself.
+- **Wireless RTD Sensor** *(private, in development)* - Wireless Pt1000 temperature sensor (XIAO nRF52840 + MAX31865, Bluetooth), with its firmware, a KiCad circuit board and a Matrika add-on.
 - **Blower Health Sensor** *(private, in development)* - Low-cost sensor that learns how a blower or pump normally runs from vibration, sound and temperature, and reports health and the likely fault over Modbus RS-485, with a Wi-Fi gateway, a dashboard for PC and phone, and a repair-date estimate.
+- **Pentraya Timetable** *(private, in development)* - Class and exam timetable scheduling software.
 - **Reelforge** *(private, in development)* - Free AI film studio: a Rust + React app that runs open-source generative models on Kaggle's free GPUs.
 - **PCM Enthalpy–Porosity Solver** *(private)* - 2D Julia solver for PCM melting and solidification with natural convection, validated against thermocouple measurements over a full heating–cooling cycle.
 - **Solar Collector Ray Tracing** *(private)* - SolTrace Monte Carlo models of a parabolic-trough collector, comparing receiver sizes.
