@@ -19,6 +19,7 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 - [**Thermochemical Energy Storage Database**](https://github.com/christophersathya-bit/thermochemical-energy-storage-database) ![stars](https://img.shields.io/github/stars/christophersathya-bit/thermochemical-energy-storage-database?style=flat&label=stars&color=e3b341) - 65 thermochemical storage materials and reactions, with classification, a 1D reactor model, an OpenFOAM packed-bed case and ML models.
 - [**Sensible Heat Storage**](https://github.com/christophersathya-bit/sensible-heat-storage) ![stars](https://img.shields.io/github/stars/christophersathya-bit/sensible-heat-storage?style=flat&label=stars&color=e3b341) - 15 sensible-heat storage media from 0 to ~2000 °C, plus 3,000 synthetic storage cases.
 - [**Computational Fluid Dynamics in Julia**](https://github.com/christophersathya-bit/Computational-Fluid-Dynamics-Julia) ![stars](https://img.shields.io/github/stars/christophersathya-bit/Computational-Fluid-Dynamics-Julia?style=flat&label=stars&color=e3b341) - Beginner-friendly CFD: finite differences to finite volume to 2D convection–diffusion, with theory, exercises and validated results.
+- [**GPU Design in 3D**](https://github.com/christophersathya-bit/gpu-design-3d) ![stars](https://img.shields.io/github/stars/christophersathya-bit/gpu-design-3d?style=flat&label=stars&color=e3b341) - Verilog for a video series that builds a small GPU from logic gates to graphics, one block at a time, with a simulation test for every block and a small assembler.
 - [**GPT-2 from Scratch**](https://github.com/christophersathya-bit/GPT2_Model_Build) ![stars](https://img.shields.io/github/stars/christophersathya-bit/GPT2_Model_Build?style=flat&label=stars&color=e3b341) - A GPT-2 style transformer language model built from scratch in TensorFlow.
 
 ### Building
@@ -46,7 +47,7 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 
 ### 🛠️ Tech stack
 
-**Languages:** Python · Julia · Rust · C/C++ · MATLAB · TypeScript/React  
+**Languages:** Python · Julia · Rust · C/C++ · Verilog · MATLAB · TypeScript/React  
 **ML / AI:** TensorFlow · PyTorch · scikit-learn · Hugging Face  
 **HPC:** MPI · OpenMP · CUDA · Linux · Slurm  
 **Simulation:** OpenFOAM · Elmer · Gmsh · FreeCAD · TRNSYS · SolTrace · ANSA · NX CAD · CATIA
