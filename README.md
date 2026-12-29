@@ -35,6 +35,7 @@ I build **open datasets**, **physics-informed machine learning**, **CFD solvers*
 - **Reelforge** *(private, in development)* - Free AI film studio: a Rust + React app that runs open-source generative models on Kaggle's free GPUs.
 - **PCM Enthalpy–Porosity Solver** *(private)* - 2D Julia solver for PCM melting and solidification with natural convection, validated against thermocouple measurements over a full heating–cooling cycle.
 - **Solar Collector Ray Tracing** *(private)* - SolTrace Monte Carlo models of a parabolic-trough collector, comparing receiver sizes.
+- **Industrial Automation with AI** *(private, access on request)* - Code for a 13-module video course from PLC programming to digital twins: CODESYS, Python and Matrika examples for control, predictive maintenance, machine vision and physics simulation.
 
 💡 *Find a dataset useful? A ⭐ on the repo or an Issue with feedback helps a lot.*
 
